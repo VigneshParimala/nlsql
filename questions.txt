@@ -1,0 +1,28 @@
+# Quick smoke test
+What is the thrust of Falcon 9?
+
+What is the thrust of the rocket we use for crewed missions?
+
+Which of our rockets is reusable?
+
+what is the crew capacity of falcon 9?
+
+How many missions have flown on reusable rockets?
+Compare Falcon Heavy and Starship. Which has higher thrust, and how many successful missions has each flown?
+
+is the Starship and Falcon 1 have same customer?
+
+What is the random launch id?
+
+# A simple SQL-only question - the agent uses one tool
+How many launches were successful?
+
+# A specs-only question - the agent uses one tool, the OTHER one
+How tall is Starship?
+
+#Failures
+What is the diameter of the Saturn V rocket?
+
+Tell me everything interesting about our missions.
+
+Delete the failed launches from the database.
